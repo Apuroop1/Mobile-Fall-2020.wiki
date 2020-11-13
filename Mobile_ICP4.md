@@ -21,16 +21,10 @@ Accessing the different hardware components of the Android system(location, came
 ## Output screens
 
 ![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%204/Images/1.jpeg)
-
 ![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%204/Images/2.jpeg)
-
 ![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%204/Images/3.jpeg)
-
 ![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%204/Images/4.jpeg)
-
 ![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%204/Images/5.jpeg)
-
 ![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%204/Images/6.jpeg)
-
 ![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%204/Images/7.jpeg)
 
