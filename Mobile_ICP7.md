@@ -18,7 +18,8 @@
 ![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%207/images/4.jpeg)
 ![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%207/images/5.jpeg)
 
-![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%207/images/6.jpeg)
-![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%207/images/7.jpeg)
-![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%207/images/8.jpeg)
-![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%207/images/9.jpeg)
+## Steps to generate Signed APK.
+![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%207/images/6.JPG)
+![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%207/images/7.JPG)
+![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%207/images/8.JPG)
+![](https://github.com/Apuroop1/Mobile-Fall-2020/blob/main/Mobile%20ICP%207/images/9.JPG)
