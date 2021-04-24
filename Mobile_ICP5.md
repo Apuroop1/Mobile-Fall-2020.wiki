@@ -1,4 +1,4 @@
-## Objective
+## Objective.
 
 ## SQLITE
 * Update a record
